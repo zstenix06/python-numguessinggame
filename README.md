@@ -10,3 +10,5 @@ Hard: 3 Attempts
 
 You will be asked to input your guess and then told where your answer is in relation to the random number. If you guess correctly then you win the game, if not then you can retry when asked to "play again".
 
+Project idea from:
+https://roadmap.sh/projects/number-guessing-game
