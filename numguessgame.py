@@ -49,4 +49,8 @@ while chances > 0:
     else:
         print(f"Sorry, you've run out of chances. The correct number was {number_to_guess}.")
 
-input("Press Enter to exit the game.")
+play_again = input("Would you like to play again? (yes/no): ")
+if play_again == "yes":
+    exec(open("numguessgame.py").read())
+else:
+    print("Thank you for playing! Goodbye!")
